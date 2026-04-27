@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell auth-page-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark">🌱</div>
+        <div>
+          <p class="eyebrow">Role Selection</p>
+          <h1>HabitFlow</h1>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Choose Your Workspace
+        </div>
+      </div>
+    </header>
+
+    <main class="auth-shell auth-page-layout">
+      <section class="hero-card auth-copy-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome</p>
+          <h2>Choose how you want to enter HabitFlow.</h2>
+          <p class="hero-text">
+            Users can manage habits, tasks, and notes. Admins can review and manage registered accounts.
+          </p>
+        </div>
+        <div class="hero-highlight auth-highlight">
+          <p class="mini-label">Paths</p>
+          <div class="hero-score auth-score-stack">
+            <span>User or Admin</span>
+          </div>
+          <p class="muted-copy">Pick the workspace that matches your role.</p>
+        </div>
+      </section>
+
+      <section class="feature-grid">
+        <article class="panel form-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">User</p>
+              <h3>I'm a User</h3>
+            </div>
+          </div>
+          <p class="hero-text">Register or continue to your personal dashboard.</p>
+          <a class="primary-link" href="/register.html">Continue as User</a>
+        </article>
+
+        <article class="panel form-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Admin</p>
+              <h3>I'm an Admin</h3>
+            </div>
+          </div>
+          <p class="hero-text">Sign in with the configured admin email to manage users.</p>
+          <a class="primary-link" href="/admin-login.html">Continue as Admin</a>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

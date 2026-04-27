@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow Admin Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell auth-page-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark">🛡️</div>
+        <div>
+          <p class="eyebrow">Admin Access</p>
+          <h1>HabitFlow</h1>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Restricted Panel
+        </div>
+      </div>
+    </header>
+
+    <main class="auth-shell auth-page-layout">
+      <section class="hero-card auth-copy-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Admin Sign In</p>
+          <h2>Enter the configured admin email to continue.</h2>
+          <p class="hero-text">
+            HabitFlow will issue a JWT, verify your admin access, and then open the admin panel.
+          </p>
+        </div>
+        <div class="hero-highlight auth-highlight">
+          <p class="mini-label">Access</p>
+          <div class="hero-score auth-score-stack">
+            <span>Admin Only</span>
+          </div>
+          <p class="muted-copy">Use the email configured in <code>application.yml</code>.</p>
+        </div>
+      </section>
+
+      <section class="auth-grid auth-grid-single">
+        <article class="panel auth-panel auth-flow-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Login</p>
+              <h3>Continue to Admin Panel</h3>
+            </div>
+          </div>
+
+          <div id="adminMessage" class="info-banner hidden"></div>
+
+          <form id="adminLoginForm" class="stack-form">
+            <label>
+              Admin Email
+              <input id="adminEmailInput" type="email" placeholder="admin@habitflow.local" required />
+            </label>
+            <button class="primary-button" type="submit">Continue to Admin Panel</button>
+          </form>
+
+          <div class="auth-help">
+            <p>Need the user dashboard instead?</p>
+            <a class="primary-link" href="/register.html">Go to User Registration</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>

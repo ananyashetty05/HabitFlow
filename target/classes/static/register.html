@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HabitFlow Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell auth-page-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark">🌱</div>
+        <div>
+          <p class="eyebrow">Create Account</p>
+          <h1>HabitFlow</h1>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Email Verification
+        </div>
+      </div>
+    </header>
+
+    <main class="auth-shell auth-page-layout">
+      <section class="hero-card auth-copy-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Secure Signup</p>
+          <h2>Verify your email to create your account.</h2>
+          <p class="hero-text">
+            We'll send a 6-digit code to your email. Once verified, your account will be submitted for admin approval.
+          </p>
+        </div>
+        <div class="hero-highlight auth-highlight">
+          <p class="mini-label">Flow</p>
+          <div class="hero-score auth-score-stack">
+            <span id="authPreviewName">You</span>
+          </div>
+          <p class="muted-copy">Verify your email and get started.</p>
+        </div>
+      </section>
+
+      <section class="auth-grid auth-grid-single">
+        <article class="panel auth-panel auth-flow-panel">
+
+          <!-- STEP 1: Name + Email -->
+          <div id="step1">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Step 1 of 2</p>
+                <h3>Enter your details</h3>
+              </div>
+            </div>
+            <div id="step1Message" class="info-banner hidden"></div>
+            <div class="stack-form">
+              <label>
+                Full Name
+                <input id="registerNameInput" type="text" placeholder="Ananya Shetty" />
+              </label>
+              <label>
+                Email
+                <input id="registerEmailInput" type="email" placeholder="you@example.com" />
+              </label>
+              <button class="primary-button" id="sendOtpBtn" type="button">Send Verification Code</button>
+            </div>
+            <div class="auth-help">
+              <p>Already have an account?</p>
+              <a class="primary-link" href="/app.html">Go to Dashboard</a>
+            </div>
+          </div>
+
+          <!-- STEP 2: OTP entry -->
+          <div id="step2" style="display:none">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Step 2 of 2</p>
+                <h3>Enter verification code</h3>
+              </div>
+            </div>
+            <div id="step2Message" class="info-banner hidden"></div>
+            <p class="muted-copy" style="margin-bottom:16px">
+              We sent a 6-digit code to <strong id="sentToEmail"></strong>
+            </p>
+            <div class="stack-form">
+              <label>
+                Verification Code
+                <input id="otpInput" type="text" inputmode="numeric" maxlength="6"
+                  placeholder="123456"
+                  style="letter-spacing:6px;font-size:1.4rem;text-align:center" />
+              </label>
+              <button class="primary-button" id="verifyOtpBtn" type="button">Verify &amp; Create Account</button>
+              <button class="ghost-link" id="resendOtpBtn" type="button" style="margin-top:8px">Resend code</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Pending approval -->
+          <div id="step3" style="display:none">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Almost there</p>
+                <h3>Account submitted!</h3>
+              </div>
+            </div>
+            <div class="pending-banner" style="margin-top:16px">
+              ✅ Your email has been verified and your account is <strong>pending admin approval</strong>.
+              You will be able to log in once an admin reviews your request.
+            </div>
+            <div class="auth-help" style="margin-top:24px">
+              <a class="primary-link" href="/index.html">Back to home</a>
+            </div>
+          </div>
+
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>

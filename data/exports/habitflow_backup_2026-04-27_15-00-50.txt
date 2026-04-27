@@ -1,0 +1,22 @@
+=== HabitFlow Database Export ===
+Timestamp: 2026-04-27_15-00-50
+
+USERS:
+User[id=1, name='Admin', email='admin@habitflow.local', verified=true, active=true]
+User[id=2, name='Ananya Shetty', email='ananya.shetty@mitwpu.edu.in', verified=true, active=true]
+
+HABITS:
+(none)
+
+HABIT LOGS:
+(none)
+
+TASKS:
+(none)
+
+NOTES:
+(none)
+
+AI INTERACTIONS:
+(none)
+
